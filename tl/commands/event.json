@@ -11,6 +11,8 @@
   "EV_NOT_ENOUGH_SILVERS": "Kailangan mo ng **{{amount}}** na **Silver** para makabili nito",
   "BOUGHT_BACKGROUND": "Congrats! Binili mo ang **{{amount}}** **{{bgName}}** **Background**",
   "GET_FRAME_INFO": "_Magkaron ng random event **Frame** sa **200** <:gemgame:862598030562033694> o **30** <:wist:870339503427027005>_",
+  "GET_FRAME_PRICE_INFO": "_Magkaron ng random event **Frame** sa {{prices}}_",
+  "PRICE_CHANGED": "Nagbago ang presyo mula nang ipakita ito, kaya walang nabawas. Pakisubukang muli.",
   "ALREADY_IN_LOTTERY": "Ikaw ay nasa lottery na",
   "CHEST_MODAL_LABEL": "Bilang ng {{item}} chests",
   "LB_BUTTON_LABEL": "Talaan ng mga nangunguna",
