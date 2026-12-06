@@ -65,5 +65,6 @@
   "NO_MATCHING_ORDERS_FOUND": "No matching orders were found, but the order was listed on the market",
   "ORDER_PLACED_SUCCESSFULL": "The order was successfully placed",
   "TOO_MANY_OPEN_ORDERS": "You already have {{max}} open orders. Cancel one in \"My Orders\" before placing another. Nothing was charged.",
-  "MORE_FILLS": "and {{count}} more"
+  "MORE_FILLS": "and {{count}} more",
+  "PANEL_EXPIRED": "This trade panel has expired. Run the command again to place an order."
 }
