@@ -53,5 +53,6 @@
   "TRADELOCK_VERIFY": "Use the Verify button in your sui or the DM we sent you.",
   "CARD_CHANGED": "{{author}} This card changed since you opened this. Run the command again.",
   "CARDS_CHANGED": "{{author}} Some of these cards changed since you opened this. Run the command again.",
-  "CARD_LISTED": "{{author}} Cards listed on the card market can't be moved, burned or changed. Take the listing down first."
+  "CARD_LISTED": "{{author}} Cards listed on the card market can't be moved, burned or changed. Take the listing down first.",
+  "OUTCOME_UNKNOWN": "We could not confirm whether this went through. Check your inventory before you try again."
 }
