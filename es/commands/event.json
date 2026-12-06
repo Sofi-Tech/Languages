@@ -36,6 +36,8 @@
     "BG_EMBED_TITLE": "SOFI: EVENT",
     "FRAME_EMBED_TITLE": "SOFI: EVENT",
     "GET_FRAME_INFO": "- Obtenga un frame de event aleatorio por 200 <:gemgame:862598030562033694>",
+    "GET_FRAME_PRICE_INFO": "- Obtenga un frame de event aleatorio por {{prices}}",
+    "PRICE_CHANGED": "El precio cambió desde que se mostró, así que no se te cobró nada. Inténtalo de nuevo.",
     "FRAME_MODAL_PLACEHOLDER": "Eg: 2 | Puedes comprar un máximo de 20 frames",
     "FRAME_MODAL_TITLE": "SOFI: EVENT",
     "INVALID_AMOUNT_FRAMES": "Cantidad ingresada de frames inválida",
