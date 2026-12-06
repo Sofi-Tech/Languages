@@ -63,5 +63,7 @@
   "TRADE_TOTAL": "Total",
   "TRADE_LOGS": "__**Trade Logs**__",
   "NO_MATCHING_ORDERS_FOUND": "No matching orders were found, but the order was listed on the market",
-  "ORDER_PLACED_SUCCESSFULL": "The order was successfully placed"
+  "ORDER_PLACED_SUCCESSFULL": "The order was successfully placed",
+  "TOO_MANY_OPEN_ORDERS": "You already have {{max}} open orders. Cancel one in \"My Orders\" before placing another. Nothing was charged.",
+  "MORE_FILLS": "and {{count}} more"
 }
