@@ -32,6 +32,7 @@
     "AUTHOR_QUARANTINED": "{{author}} Вы находитесь на карантине. Ознакомьтесь с нашим [Руководством](<https://guide.sofi.gg/user-status#quarantined>) для получения более подробной информации о карантине.",
     "NEGATIVE_AMOUNT": "{{author}} Вы не можете купить отрицательное число предметов",
     "AUTHOR_UNVERIFIED": "{{author}} Вы не прошли проверку",
+    "AUTHOR_DELETED": "{{author}} Этот аккаунт был удалён",
     "ERROR": "{{author}} Произошла ошибка. Пожалуйста, попробуйте снова.",
     "MODAL_ERROR_RESPONSE": "Произошла ошибка при получении ответа. Пожалуйста, попробуйте снова!",
     "PAGE_INFO": "Страница: {{currentPage}}/{{maxPages}}",
