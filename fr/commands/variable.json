@@ -28,6 +28,7 @@
     "HP": "Vie",
     "NEGATIVE_AMOUNT": "{{author}} Vous ne pouvez pas acheter une quantité négative d'item",
     "AUTHOR_UNVERIFIED": "{{author}} Vous n'êtes pas vérifié(e)",
+    "AUTHOR_DELETED": "{{author}} Ce compte a été supprimé",
     "ERROR": "{{author}} Une erreur est survenue. Veuillez réessayer.",
     "AUTHOR_BLACKLISTED": "{{author}} Vous êtes sur liste noire",
     "MEMBER_BLACKLISTED": "{{author}} Cet utilisateur est sur liste noire",
