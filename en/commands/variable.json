@@ -56,5 +56,6 @@
   "CARDS_CHANGED": "{{author}} Some of these cards changed since you opened this. Run the command again.",
   "CARD_LISTED": "{{author}} Cards listed on the card market can't be moved, burned or changed. Take the listing down first.",
   "OUTCOME_UNKNOWN": "We could not confirm whether this went through. Check your inventory before you try again.",
-  "CARD_ASSET_MISSING": "{{author}} This card can't be drawn right now: one of its images is missing. Please let the staff know."
+  "CARD_ASSET_MISSING": "{{author}} This card can't be drawn right now: one of its images is missing. Please let the staff know.",
+  "IMAGE_ASSET_MISSING": "{{author}} This can't be drawn right now: one of its images is missing. Please let the staff know."
 }
